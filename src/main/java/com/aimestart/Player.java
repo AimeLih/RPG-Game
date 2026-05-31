@@ -10,14 +10,14 @@ public class Player {
     private int atk;
     private int crit = 0;
     private int speed;
-    private int level = 1;
+    private int level = 2;
     private int xpbar = 0;
     private int endbar = 100;
     private int gold = 20;
 
 
 
-   //deal with chance effects
+    //deal with chance effects
     Random rand = new Random();
     ArrayList<String> StartingWeapons = new ArrayList<>();
     //Enemy class
@@ -35,11 +35,11 @@ public class Player {
 
 
     public Player(int hp, int speed){
-       // StartingWeapons.addAll(Arrays.asList("Rusted Dagger", "Wooden Sword", "Old Scythe"));
+        // StartingWeapons.addAll(Arrays.asList("Rusted Dagger", "Wooden Sword", "Old Scythe"));
         //int randomness = rand.nextInt(StartingWeapons.size());
-      //  String randomweapon = StartingWeapons.get(randomness);
+        //  String randomweapon = StartingWeapons.get(randomness);
         this.hp = hp;
-       // this.Weapon = randomweapon;
+        // this.Weapon = randomweapon;
         this.speed = speed;
         backpack.put("Health Potion", 2);
     }
@@ -178,7 +178,7 @@ public class Player {
     public void start() {
         boolean weaponselected = false;
         System.out.println("Welcome traveler to the world of Rashinova.");
-             addDelay(2500);
+        addDelay(2500);
         System.out.println("Rashinova used to be a peaceful realm until it fell to the clutches of evil and now its a home for monsters and evil alike.");
         addDelay(3500);
         System.out.println("Please take up arms and bring peace back to Rashinova traveler");
@@ -328,10 +328,10 @@ public class Player {
     public void checkbag() {
         boolean t = true;
         while (t) {
-        for (String i : backpack.keySet()) {
-            System.out.println(i + ": " + backpack.get(i));
-        }
-        String bagcheck = scan.nextLine();
+            for (String i : backpack.keySet()) {
+                System.out.println(i + ": " + backpack.get(i));
+            }
+            String bagcheck = scan.nextLine();
 
             switch (bagcheck) {
                 case "Health Potion":
